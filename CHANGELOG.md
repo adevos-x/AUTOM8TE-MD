@@ -5,6 +5,11 @@ Send `.update` to your bot to get the latest version.
 
 Format: **Added** new things, **Changed** things that work differently, **Fixed** things that were broken.
 
+## [1.0.11] - 2026-12-1
+
+## Saving 
+- Try saving 250+ bots
+
 ## [1.1.0] - 2026-11-16
 
 ## Fixed 
