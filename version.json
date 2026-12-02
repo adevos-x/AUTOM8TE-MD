@@ -1,9 +1,9 @@
 {
-  "latest": "1.0.11",
+  "latest": "1.0.12",
   "min": "1.0.0",
-  "ref": "v1.0.11",
-  "released": "2026-12-1",
+  "ref": "v1.0.12",
+  "released": "2026-12-2",
   "notes": [
-    "Saving 250+ bots"
+    "Fixed some common issues"
   ]
 }
