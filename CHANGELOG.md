@@ -4,6 +4,16 @@ All notable changes to AUTOM8TE MD are listed here, newest first.
 Send `.update` to your bot to get the latest version.
 
 Format: **Added** new things, **Changed** things that work differently, **Fixed** things that were broken.
+
+## v1.0.13 - 2026-12-5
+## Fixed
+- ViewOnce Features
+- Play command
+- Autoreact status
+- Autoview status
+## Changed
+- menu default
+- for fixing menu
 ## v1.0.12 - 2026-12-2
 - Fixed some common issues 
 ## [1.0.11] - 2026-12-1
