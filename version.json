@@ -1,9 +1,9 @@
 {
-  "latest": "1.0.13",
+  "latest": "1.0.14",
   "min": "1.0.0",
-  "ref": "v1.0.13",
-  "released": "2026-12-5",
+  "ref": "v1.0.14",
+  "released": "2026-12-7",
   "notes": [
-    "Fixed Basic Features"
+    "Added some new features/commands"
   ]
 }
