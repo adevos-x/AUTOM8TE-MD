@@ -5,6 +5,9 @@ Send `.update` to your bot to get the latest version.
 
 Format: **Added** new things, **Changed** things that work differently, **Fixed** things that were broken.
 
+## V1.0.14 - 2026-12-7
+# Added some new features and commands 
+
 ## v1.0.13 - 2026-12-5
 ## Fixed
 - ViewOnce Features
